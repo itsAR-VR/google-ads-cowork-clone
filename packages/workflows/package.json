@@ -1,0 +1,11 @@
+{
+  "name": "@gacc/workflows",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@gacc/core": "0.1.0",
+    "@gacc/shared": "0.1.0"
+  }
+}

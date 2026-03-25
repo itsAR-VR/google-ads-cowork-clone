@@ -1,0 +1,15 @@
+{
+  "name": "google-ads-cowork-clone",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source clone of a Google Ads Claude/Cowork workflow using GAQL MCP + explicit Google Ads API mutations",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -ws --if-present",
+    "dev": "npm run dev -ws --if-present",
+    "lint": "npm run lint -ws --if-present",
+    "typecheck": "npm run typecheck -ws --if-present"
+  }
+}

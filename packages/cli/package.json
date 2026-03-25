@@ -1,0 +1,13 @@
+{
+  "name": "@gacc/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "gacc": "src/index.ts"
+  },
+  "dependencies": {
+    "@gacc/core": "0.1.0",
+    "@gacc/workflows": "0.1.0",
+    "@gacc/shared": "0.1.0"
+  }
+}
